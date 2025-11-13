@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Main</class>
+ <widget class="QMainWindow" name="Main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Main</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>17</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuHalaman">
+    <property name="title">
+     <string>Halaman</string>
+    </property>
+    <addaction name="actionPelanggan"/>
+    <addaction name="actionKonsultan"/>
+    <addaction name="actionLayanan"/>
+    <addaction name="actionPembayaran"/>
+   </widget>
+   <addaction name="menuHalaman"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionPelanggan">
+   <property name="text">
+    <string>Pelanggan</string>
+   </property>
+  </action>
+  <action name="actionKonsultan">
+   <property name="text">
+    <string>Konsultan</string>
+   </property>
+  </action>
+  <action name="actionLayanan">
+   <property name="text">
+    <string>Layanan Hukum</string>
+   </property>
+  </action>
+  <action name="actionPembayaran">
+   <property name="text">
+    <string>Pembayaran</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
